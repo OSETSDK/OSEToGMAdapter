@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "OSETToGMAdapter"
-  s.version      = "6.6.3.3"
+  s.version      = "6.6.3.4"
   s.summary      = "AdSet广告对接GM适配器"
   s.description  = <<-DESC
                     OSETSDK 是一个专业的广告聚合SDK，提供高效的广告展示和收益优化功能。
@@ -30,7 +30,7 @@ Pod::Spec.new do |s|
   
   # ================= 第三方依赖库 =================
  
-  s.dependency 'OSETSDK'
+  s.dependency 'OSETSDK', '>=6.6.0.0'
   s.dependency 'Ads-CN-Beta/BUAdSDK'
   s.dependency 'Ads-CN-Beta/CSJMediation'
 end
